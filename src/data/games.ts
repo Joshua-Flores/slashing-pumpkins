@@ -31,6 +31,8 @@ export const games: Game[] = [
     awayTeam: 'Slashing Pumpkins',
     homeTeam: 'Alers',
     time: '2026-12-14T19:20:00-05:00',
+    awayTeamScore: 2,
+    homeTeamScore: 1,
   },
   {
     awayTeam: 'Lightning',
